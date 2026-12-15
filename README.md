@@ -30,7 +30,7 @@ Systems Engineer with 3+ years of experience building web applications and worki
   [Live App](https://dailyecbrates.com/) · [Repository](https://github.com/2020LM/CurrencyConverter)
 
 
-  ![ECB Currency Converter screenshot](./assets/MainPage.png))
+  ![ECB Currency Converter screenshot](./assets/MainPage.png)
 
 ---
 
