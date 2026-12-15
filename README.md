@@ -24,10 +24,14 @@ Systems Engineer with 3+ years of experience building web applications and worki
   [Live App](https://focustimeritisfocustime.com/) · [Repository](https://github.com/2020LM/FocusTimer)
 
 
+
+
   ![Focus Timer screenshot](./assets/MainDashBoard.webp)
 
 - **ECB Currency Converter** — 12-currency financial conversion application in React and TypeScript consuming daily European Central Bank rates, RTK Query for automated caching/deduplication and resilient loading/error states, and Jest unit tests (96–100 Lighthouse scores on desktop and mobile).  
   [Live App](https://dailyecbrates.com/) · [Repository](https://github.com/2020LM/CurrencyConverter)
+
+
 
 
   ![ECB Currency Converter screenshot](./assets/MainPage.png)
