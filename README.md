@@ -22,10 +22,14 @@ Systems Engineer with 3+ years of experience building web applications and worki
 
 - **Focus Timer** — Localized (EN, ES, PT, HI) productivity web app built with strict TypeScript and Redux Toolkit, featuring customizable intervals, ambient soundscapes, preference caching, accessibility support, and Jest / React Testing Library coverage (100/100 desktop Lighthouse across all categories).  
   [Live App](https://focustimeritisfocustime.com/) · [Repository](https://github.com/2020LM/FocusTimer)
+
+
   ![Focus Timer screenshot](./assets/MainDashBoard.webp)
 
 - **ECB Currency Converter** — 12-currency financial conversion application in React and TypeScript consuming daily European Central Bank rates, RTK Query for automated caching/deduplication and resilient loading/error states, and Jest unit tests (96–100 Lighthouse scores on desktop and mobile).  
   [Live App](https://dailyecbrates.com/) · [Repository](https://github.com/2020LM/CurrencyConverter)
+
+
   ![ECB Currency Converter screenshot](./assets/MainPage.png))
 
 ---
